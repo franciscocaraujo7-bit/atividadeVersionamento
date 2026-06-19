@@ -1,3 +1,11 @@
 git status : minha branch principal e o status dos meus commits
+
 8cb9a06 (HEAD -> master) feat: cria arquivo README inicialEvidência
+
 git diff: Serve para diferenciar o meu ultimo comit para oque foi criado agora.
+
+git log: Mostra todos os acessos de forma mais detalhada,tanto de usuario quanto os horarios e as ações emitidas.
+
+git log --oneline: Mostra todos os detalhes, porem de forma mais resumida/bruta.
+
+git show: Mostra apenas  as informações e alterações  utilizados no dia atual.

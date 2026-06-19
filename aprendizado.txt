@@ -1,0 +1,5 @@
+aprendi a comando de iniciar o comando local; (git init)
+aprendi o comando de logim de nome: (git config --global user.name ""Nome)
+e do email: ( git config --global user.email (email) )
+Aprendi a adicionar o arquivo ao Stage: que é utilizando o código (git add .)
+aprendi a criação de arquivos: utilizando o código ( git commit -m (NOME DO ARQUIVO) )
